@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Jimmy's Netflix</title>
+        <link rel="stylesheet" href="Jimmys_netflix_design.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <script src="Jimmys_netflix_script.js" defer></script>
+    </head>
+    <body>
+        <div class="main">
+
+<nav>
+    <span class="logo_container">
+        <img class="logo" src="assets/logo.svg" alt="Netflix">
+    </span>
+
+    <div class="nav_actions">
+        
+        <div class="language_wrapper" style="position: relative;">
+            
+            <button class="language_button" id="langBtn" onclick="toggleLanguage()">
+                English <span class="arrow">▼</span>
+            </button>
+            
+            <div class="language_dropdown" id="langMenu">
+                <a href="#">English</a>
+                <a href="#">Hindi</a>
+                <a href="#">Tamil</a>
+                <a href="#">Telugu</a>
+            </div>
+        </div>
+
+        <button class="signin_button">Sign-in</button>
+    </div>
+</nav>
+            <div class="box">
+
+            </div>
+            <div class="hero">
+                <div class="hero_section">
+                <span class="hero1">Unlimited movies, TV shows, and Games</span>
+                </div>
+                <span class="hero2">Starts at ₹149. Cancel any time.</span> 
+                <span class="hero3">Ready to watch? Enter your email to create or restart your membership.</span>
+
+                <div>
+                    <input class="text_box" type="text" placeholder="Email Address">
+                    <button class="get_started_button">Get Started</button>
+                </div>  
+            </div>
+
+
+            <div class="separator"></div>
+            <div class="curve-under-glow"></div>
+
+        </div>
+
+
+
+
+        <div class="trending_section">
+            <h3>Trending Now</h3>
+
+
+            <div class="movie_list_wrapper">
+                    <button class="scroll_btn scroll_btn_left" id="scrollLeft">‹</button>
+                    <button class="scroll_btn scroll_btn_right" id="scrollRight">›</button>
+
+
+            <div class="movie_list">
+                <ul class="movie_list" id="movieList">
+
+                <li class="movie_box">
+                    <span class="rank">1</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABXMlNt8lRlEH5nkoYUHkzaYFsKJJvQq-3wQ4-DyYWQmKlxu9qrynyD5cNZEHPowiQL9IPEPbTSBM9B-id8nR8QPVfL1P_CQjPOqe5ZsDbekwH5AVJbhS3v4gSBXhZb4qdcE6.webp" alt="Movie_1">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">2</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABVeIHiYaDJJIysNwDA2dgsHF3DpeFf1lXUwfmyaYJGvJxptKGrreOWRiosLCEviE_yZybYWhxEPSmyxoSVNhCycRblBIR_sH38c.webp" alt="Movie_2">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">3</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABVbXUoTNkiWeGLsVtY9HIcuwl1a3-qGoR3UlqNqTqNaSBIYjd0DYeSO0mJcKaiMaH4AYtFRuqnHeuwcxSB3sofkfoh_zn_c9A80.webp" alt="Movie_3">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">4</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABTk_B0l_BvDJ7CQuWOAax9ZKSAe65vFGUMjAee8pcvuYXDFDvcnFaF8nOEuwxBg-TFKzHTqhdD3D7zlMsXSpA_BQTHf-ouBVNdwJIJvNQzUGje4WVrnptKL5Ywqu9hV7pg3A.webp" alt="Movie_4">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">5</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABbYO2gjJ1FS1sOclm-qxujj4AMMEnOQXvLRyAxUhpecdfWiICDz2zBlM31jFAdOU2lfZ57ZhXdTP5VfvwyoBE_SDTG4AuVN7XaE.webp" alt="Movie_5">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">6</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABTJf3e14TtZ2Z3216UaphDq5nf1SaFyC-0R59wDCSyGdNROqYPTHg8g8SU0kbcn61BMumEkghBN8r11S6_bhQvNJ4oQD4oECM-M.webp" alt="Movie_6">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">7</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABeCCglLBrw6BajbQyAT0g08g88dk_z2qTbyI1Y9WfinR4rX-udHODVOR5e_XvOu4hpi1TzZs4NJnERhCyHkprPNWdMFfI4zBQtmF3xq6cMrVC_JoV4HU78XwY2lWKOp2qoNs.webp" alt="Movie_7">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">8</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABXLOUf6TNdS8sylXNBMihvGsY59_SMkuPEGzK8QYyvWQcmVIFfb45xlNKv4oQo19hkUKXxtBaSTU3lPt-z0eQyzgTbUMLcMqyQjCRBQqgv_NKvizymJ-OmChC9oF8j-9LJd8.webp" alt="Movie_8">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">9</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABRyZw5hVzYNlj5cnTUlbq5EqtdSdsAsspntVAHNzTW-VaxaTK4A5d_0pDxPjmoxcs7O51dpWAhCpvB-1r6tBUotO4OHGYteFQzA.webp" alt="Movie_9">
+                    </span>
+                </li>
+
+                <li class="movie_box">
+                    <span class="rank">10</span>
+                    <span  class="thumbnail">
+                        <img src="Thumbnails/AAAABemK-aHwX63DztqbWwQ0xnYGvHYuoYkQ3l3ZIwftPjmuJxC461m-FOI7ZN_bzolsgGd_3_dbacKgr5mV292UjjEYJGCgIubIQOs.webp" alt="Movie_10">
+                    </span>
+                </li>
+
+
+                </ul>
+                
+
+            </div>
+        </div>
+
+
+
+
+   
+        <div class="reasons_section">
+            <h3 class="section_title">More reasons to join</h3>
+
+            <div class="reasons_grid">
+        
+                <div class="reason_card">
+                    <h3>Enjoy on your TV</h3>
+                    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                    <div class="card_icon">
+                        <img src="icons/icon1.svg" alt="TV"> 
+                    </div>
+                </div>
+
+                <div class="reason_card">
+                    <h3>Download shows offline</h3>
+                    <p>Save your favourites easily and always have something to watch.</p>
+                    <div class="card_icon">
+                        <img src="icons/icon3.svg" alt="Download">
+                    </div>
+                </div>
+
+                <div class="reason_card">
+                    <h3>Watch everywhere</h3>
+                    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                    <div class="card_icon">
+                        <img src="icons/icon2.svg" alt="Watch">
+                    </div>
+                </div>
+
+                <div class="reason_card">
+                    <h3>Create profiles for kids</h3>
+                    <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+                    <div class="card_icon">
+                        <img src="icons/icon4.svg" alt="Kids">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+        <div class="faq_section">
+            <h2 class="section_title">Frequently Asked Questions</h2>
+
+            <div class="faq_list">
+        
+                <button class="faq_question">
+                    What is Netflix? 
+                    <span class="plus_icon">+</span>
+                </button>
+
+                <button class="faq_question">
+                    How much does Netflix cost? 
+                    <span class="plus_icon">+</span>
+                </button>
+
+                <button class="faq_question">
+                    Where can I watch? 
+                    <span class="plus_icon">+</span>
+                </button>
+
+                <button class="faq_question">
+                    How do I cancel? 
+                    <span class="plus_icon">+</span>
+                </button>
+
+                <button class="faq_question">
+                    What can I watch on Netflix? 
+                    <span class="plus_icon">+</span>
+                </button>
+
+                <button class="faq_question">
+                    Is Netflix good for kids? 
+                    <span class="plus_icon">+</span>
+                </button>
+
+            </div>
+        </div>
+
+
+
+        <div class="footer_section">
+
+            <div class="footer_cta">
+                <p class="hero3">What are you waiting for? Enter your e-mail and get started.</p>
+                <div class="footer_input_wrapper">
+                    <input class="text_box" type="text" placeholder="Email Address">
+                    <button class="get_started_button">Get Started</button>
+                </div>
+            </div>
+
+            <p class="footer_top_text">Questions? Call 000-800-919-1743</p>
+
+            <div class="footer_links">
+                <a href="#">FAQ</a>
+                <a href="#">Help Centre</a>
+                <a href="#">Account</a>
+                <a href="#">Media Centre</a>
+                
+                <a href="#">Investor Relations</a>
+                <a href="#">Jobs</a>
+                <a href="#">Ways to Watch</a>
+                <a href="#">Terms of Use</a>
+                
+                <a href="#">Privacy</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate Information</a>
+                <a href="#">Contact Us</a>
+                
+                <a href="#">Speed Test</a>
+                <a href="#">Legal Notices</a>
+                <a href="#">Only on Netflix</a>
+            </div>
+            <p class="footer_country">Netflix India</p>
+        </div>
+        </div>
+
+
+
+
+    <script src="Jimmys_netflix_script.js"></script>
+    </body>
+
+</html>
+
+
